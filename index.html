@@ -1,279 +1,367 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#141110">
-<title>Daniru Hikari — дизайн и разработка сайтов</title>
-<meta name="description" content="Дизайн и разработка сайтов под ключ: лендинги, сайты компаний, интернет-магазины, доработка. Рейтинг 5,0 на Профи.ру.">
-<link rel="icon" href="assets/dh-icon.png">
-<link rel="preload" as="font" type="font/woff2" href="fonts/heading.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="fonts/ui.woff2" crossorigin>
-<link rel="stylesheet" href="site.css">
-<script>
-(function(){var d=document.documentElement;d.classList.add('js');try{if(!sessionStorage.getItem('hikari-intro')&&!location.hash&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro-on');d.style.setProperty('--intro-delay','1.2s');sessionStorage.setItem('hikari-intro','1')}}catch(e){}})();
-</script>
-<script defer src="data.js"></script>
-<script defer src="site.js"></script>
-</head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141310"><title>Daniru Hikari — дизайн и разработка сайтов</title>
+  <meta name="description" content="Интерактивная мастерская Daniru Hikari. Дизайн и разработка сайтов под ключ.">
+  <script>if("IntersectionObserver" in window)document.documentElement.classList.add("stage-materials")</script>
+  <script defer src="home-study.js"></script><script defer src="scene.js?v=client-works"></script><script defer src="motion.js?v=book-home"></script>
+<script defer src="entrances.js"></script><link rel="stylesheet" href="classic-home.css"><link rel="stylesheet" href="closing-edition.css"><link rel="stylesheet" href="additions.css"></head>
 <body>
-<a class="skip-link" href="#works">К содержимому</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5 10 18 19.5 6.5"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></symbol>
-  <symbol id="i-tg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.4 4.1 2.9 11.2c-.9.4-.9 1.1 0 1.4l4.6 1.5 1.8 5.5c.2.6.5.7 1 .3l2.6-2.2 4.7 3.5c.6.3 1.1.1 1.3-.7L22.6 5c.2-.9-.4-1.3-1.2-.9zM9.6 14.4l8.300-5.300c.4-.2.700 0 .4.200l-6.800 6.200-.3 3.200z"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.800"/></symbol>
-  <symbol id="edge" viewBox="0 0 1440 22" preserveAspectRatio="none"><path d="M0 22V8.0L60 14.6L82 12.2L109 3.2L133 7.7L190 8.2L241 11.6L297 7.8L340 15.8L397 11.1L411 14.2L453 14.4L476 13.7L507 10.2L524 11.5L559 8.7L590 14.3L615 6.7L650 12.5L704 13.6L745 6.4L785 10.0L828 14.0L848 7.8L901 9.6L916 3.3L949 15.6L986 10.0L1022 15.9L1065 10.4L1122 12.0L1171 4.7L1223 13.1L1249 4.0L1272 15.2L1315 8.8L1375 12.9L1416 7.4L1436 3.3L1440 5.9V22Z"/></symbol>
-</svg>
-
-<div class="intro" aria-hidden="true"><div class="intro-seal"><img src="assets/seal-208.webp" width="208" height="181" alt=""><strong>DANIRU <b>HIKARI</b></strong></div></div>
-<div class="progress" aria-hidden="true"></div>
-
-<header class="site-header">
-  <a class="brand" href="#top" aria-label="Daniru Hikari, в начало"><img src="assets/dh-mark.svg" width="40" height="40" alt=""><span>DANIRU <b>HIKARI</b></span></a>
-  <nav class="site-nav" aria-label="Разделы сайта">
-    <a href="#works">Работы</a><a href="#reviews">Отзывы</a><a href="#process">Как работаю</a><a href="#formats">Форматы</a><a href="prices.html">Цены</a><a href="#contact">Контакты</a>
-  </nav>
-  <a class="btn btn--primary btn--sm header-cta" href="#contact" data-contact>Обсудить проект</a>
-  <button class="burger" type="button" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><span></span></button>
-</header>
-
-<main>
-<!-- ═════ Первый экран ═════ -->
-<section class="hero" id="top" aria-label="Daniru Hikari — дизайн и разработка сайтов">
-  <canvas class="hero-ridges" aria-hidden="true"></canvas>
-  <div class="hero-sun" aria-hidden="true"></div>
-  <canvas class="hero-petals" aria-hidden="true"></canvas>
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow" style="--i:0">Веб-мастерская Daniru Hikari</p>
-      <h1><span class="line" style="--l:0"><span>Ваш следующий</span></span><span class="line" style="--l:1"><span>сайт создам <em>я</em><i class="dot">.</i></span></span></h1>
-      <p class="hero-lead" style="--i:1">Дизайн и разработка сайтов под&nbsp;ключ: лендинги, сайты компаний и&nbsp;интернет-магазины.</p>
-      <div class="hero-actions" style="--i:2">
-        <a class="btn btn--primary" href="#contact" data-contact>Обсудить проект<svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--ghost" href="#works">Смотреть работы</a>
-      </div>
-      <ul class="hero-facts" style="--i:3">
-        <li><b data-count="5.0">5,0</b><span>рейтинг на Профи.ру</span></li>
-        <li><b data-count="21">21</b><span>отзыв клиентов</span></li>
-        <li><b data-count="7">7</b><span>сайтов в портфолио</span></li>
-      </ul>
-    </div>
-    <div class="hero-stage">
-      <a class="hero-sheet" href="#work=art" aria-label="Концепт сайта выставки «Искусство будущего». Открыть кейс">
-        <img src="assets/art-800.webp" srcset="assets/art-800.webp 800w, assets/art-1536.webp 1536w" sizes="(max-width: 1023px) 78vw, 640px" width="1536" height="1024" alt="" fetchpriority="high" draggable="false">
-        <span class="sheet-copy"><span class="eyebrow">Концепт · Выставка</span><strong>Искусство <em>будущего</em></strong></span>
-        <span class="sheet-open">Открыть кейс<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
-      <div class="hero-guide" aria-hidden="true"><img src="assets/guide-stage.webp" width="500" height="1000" alt="" draggable="false"></div>
-    </div>
+<dialog id="overture" aria-label="Открытие мастерской Daniru Hikari">
+  <img class="wash-source" src="assets/sumi-wash.jpg" alt="" hidden>
+  <canvas class="wash-surface" aria-hidden="true"></canvas>
+  <div class="overture-center">
+    <img class="overture-seal" src="assets/seal.png" alt="">
+    <strong>DANIRU <b>HIKARI</b></strong>
   </div>
-  <a class="scroll-cue" href="#works"><i aria-hidden="true"></i>К работам</a>
-</section>
-
-<div class="ticker" aria-hidden="true">
-  <ul><li>Лендинги</li><li>Сайты компаний</li><li>Интернет-магазины</li><li>Редизайн</li><li>Доработка</li><li>WordPress</li><li>WooCommerce</li><li>Tilda</li><li>1С-Битрикс</li></ul>
-  <ul><li>Лендинги</li><li>Сайты компаний</li><li>Интернет-магазины</li><li>Редизайн</li><li>Доработка</li><li>WordPress</li><li>WooCommerce</li><li>Tilda</li><li>1С-Битрикс</li></ul>
-</div>
-
-<!-- ═════ Работы ═════ -->
-<section class="section section--paper" id="works" aria-labelledby="works-title">
-  <div class="container">
-    <div class="section-head works-head">
-      <div style="display:grid;gap:18px">
-        <p class="eyebrow" data-reveal>Портфолио</p>
-        <h2 id="works-title" data-reveal><span>Избранные <em>работы.</em></span></h2>
-      </div>
-      <p class="lead" data-reveal style="max-width:38ch">Сайты, которые уже работают у&nbsp;клиентов. Откройте кейс, чтобы увидеть задачу, решение и&nbsp;результат.</p>
-      <div class="filters" id="filters" role="group" aria-label="Фильтр работ" data-reveal></div>
-    </div>
-    <div class="works-grid" id="works-grid" aria-live="polite"></div>
-    <noscript><p class="lead">Работы: Caraush Atelier, ОМК, Бурелом, Label Sticker, Фарма Лорд, Verde, СтройКапитал. Включите JavaScript, чтобы открыть кейсы.</p></noscript>
-  </div>
-  <svg class="edge edge--top" aria-hidden="true"><use href="#edge"/></svg>
-  <svg class="edge edge--bottom" aria-hidden="true"><use href="#edge"/></svg>
-</section>
-
-<!-- ═════ Отзывы ═════ -->
-<section class="section section--ink reviews" id="reviews" aria-labelledby="reviews-title">
-  <div class="container reviews-grid">
-    <div class="reviews-aside">
-      <p class="eyebrow" data-reveal>Отзывы с Профи.ру</p>
-      <h2 id="reviews-title" data-reveal><span>Слово <em>клиентам.</em></span></h2>
-      <p class="lead" data-reveal>Все отзывы оставлены заказчиками на Профи.ру и&nbsp;проверены площадкой. Тексты&nbsp;— без правок.</p>
-      <div class="rating" data-reveal>
-        <b data-count="5.0">5,0</b>
-        <div class="stars" aria-label="Оценка 5 из 5">
-          <svg style="--i:0" aria-hidden="true"><use href="#i-star"/></svg><svg style="--i:1" aria-hidden="true"><use href="#i-star"/></svg><svg style="--i:2" aria-hidden="true"><use href="#i-star"/></svg><svg style="--i:3" aria-hidden="true"><use href="#i-star"/></svg><svg style="--i:4" aria-hidden="true"><use href="#i-star"/></svg>
-        </div>
-        <span>21 отзыв, все с&nbsp;оценкой «5»</span>
-      </div>
-      <a class="link" href="https://profi.ru/profile/NisimuraDN/reviews/" target="_blank" rel="noopener" data-reveal>Читать на Профи.ру<svg aria-hidden="true"><use href="#i-out"/></svg></a>
-    </div>
-    <div>
-      <div class="notes" id="notes"></div>
-      <div class="reviews-more"><button class="btn btn--ghost" type="button" id="notes-more" aria-expanded="false" aria-controls="notes">Показать все 21 отзыв</button></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═════ Процесс ═════ -->
-<section class="section section--paper" id="process" aria-labelledby="process-title">
-  <div class="container process-grid">
-    <div class="process-aside">
-      <p class="eyebrow" data-reveal>Как работаю</p>
-      <h2 id="process-title" data-reveal><span>Как рождается <em>сайт.</em></span></h2>
-      <p class="lead" data-reveal>Пять шагов от первого сообщения до работающего сайта. На каждом вы видите результат и&nbsp;можете его поправить.</p>
-      <figure class="process-photo" data-reveal="zoom" data-parallax>
-        <img src="assets/bound-album-800.webp" srcset="assets/bound-album-480.webp 480w, assets/bound-album-800.webp 800w, assets/bound-album-1536.webp 1536w" sizes="(max-width: 1023px) 92vw, 520px" width="1536" height="1024" loading="lazy" decoding="async" alt="Рабочий альбом в красном переплёте на столе с кистью и краской">
-        <figcaption>Рабочий альбом Daniru Hikari</figcaption>
-      </figure>
-    </div>
-    <div style="display:grid;gap:clamp(28px,4vw,48px)">
-      <ol class="steps" id="steps">
-        <li class="step"><span class="step-seal" aria-hidden="true"></span><div class="step-body"><h3>Знакомство</h3><p>Обсуждаем задачу, смотрим сайты, которые вам нравятся. Фиксирую объём работ, цену и&nbsp;срок&nbsp;— до начала работы.</p><small>Итог: цена и срок</small></div></li>
-        <li class="step"><span class="step-seal" aria-hidden="true"></span><div class="step-body"><h3>Структура</h3><p>Собираю прототип: какие блоки будут на странице, в&nbsp;каком порядке и&nbsp;что в&nbsp;них написано.</p><small>Итог: прототип</small></div></li>
-        <li class="step"><span class="step-seal" aria-hidden="true"></span><div class="step-body"><h3>Дизайн</h3><p>Рисую первый экран и&nbsp;согласую с&nbsp;вами стиль. После этого оформляю остальные страницы.</p><small>Итог: макет</small></div></li>
-        <li class="step"><span class="step-seal" aria-hidden="true"></span><div class="step-body"><h3>Разработка</h3><p>Собираю сайт, адаптирую под телефоны, подключаю формы заявок и&nbsp;аналитику. Показываю на тестовом адресе.</p><small>Итог: сайт на тестовом адресе</small></div></li>
-        <li class="step"><span class="step-seal" aria-hidden="true"></span><div class="step-body"><h3>Запуск</h3><p>Переношу сайт на ваш домен, передаю все доступы и&nbsp;показываю, как менять тексты и&nbsp;фотографии.</p><small>Итог: сайт на вашем домене</small></div></li>
-      </ol>
-      <div class="pay" data-reveal><b>50 / 50</b><p>Половина перед стартом, половина&nbsp;— когда сайт готов. На&nbsp;крупных проектах делю оплату на три части: 40&nbsp;/ 40&nbsp;/ 20.</p></div>
-    </div>
-  </div>
-  <svg class="edge edge--top" aria-hidden="true"><use href="#edge"/></svg>
-  <svg class="edge edge--bottom" aria-hidden="true"><use href="#edge"/></svg>
-</section>
-
-<!-- ═════ Форматы ═════ -->
-<section class="section section--ink" id="formats" aria-labelledby="formats-title">
-  <div class="container">
-    <div class="section-head formats-head">
-      <div style="display:grid;gap:18px">
-        <p class="eyebrow" data-reveal>Форматы сайтов</p>
-        <h2 id="formats-title" data-reveal><span>Что вы <em>запускаете?</em></span></h2>
-      </div>
-      <a class="link" href="prices.html" data-reveal>Цены и сроки<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <div class="tabs" id="format-tabs" role="tablist" aria-label="Формат сайта" data-reveal></div>
-    </div>
-    <div class="format" id="format" role="tabpanel" tabindex="0">
-      <figure class="format-art" data-reveal="left">
-        <div class="format-frame"><div class="pics" id="format-pics"></div><figcaption><i id="format-caption"></i><span id="format-count"></span></figcaption></div>
-      </figure>
-      <div class="format-panel" id="format-panel" aria-live="polite" data-reveal="right"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═════ Вопросы ═════ -->
-<section class="section section--paper" id="faq" aria-labelledby="faq-title">
-  <div class="container faq-grid">
-    <div class="faq-aside">
-      <p class="eyebrow" data-reveal>Вопросы</p>
-      <h2 id="faq-title" data-reveal><span>Спрашивают <em>до&nbsp;старта.</em></span></h2>
-      <div class="faq-card" data-reveal><h3>Не нашли ответ?</h3><p>Напишите в&nbsp;Telegram&nbsp;— отвечу лично.</p><a class="btn btn--primary btn--sm" href="https://t.me/bestysad" target="_blank" rel="noopener">Написать в Telegram<svg class="arrow" aria-hidden="true"><use href="#i-out"/></svg></a></div>
-    </div>
-    <div class="faq-list" data-reveal>
-      <details open><summary>Сколько стоит сайт и от чего зависит цена?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>От формата и&nbsp;объёма: количества страниц, функций, готовности текстов и&nbsp;фотографий. Точную цену называю после того, как обсудим задачу,&nbsp;— до начала работы.</p><a class="link" href="prices.html">Цены и сроки по форматам<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div></details>
-      <details><summary>Как проходит оплата?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>Половина перед стартом, половина&nbsp;— когда сайт готов и&nbsp;вы его приняли. На крупных проектах делю оплату на три части: 40&nbsp;/ 40&nbsp;/ 20.</p></div></details>
-      <details><summary>На чём вы делаете сайты?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>Подбираю под задачу. Лендинги и&nbsp;сайты компаний&nbsp;— на WordPress или Tilda, магазины&nbsp;— на WooCommerce, корпоративные проекты&nbsp;— на 1С-Битрикс. Если нужна скорость и&nbsp;нестандартная анимация, верстаю на чистом коде.</p></div></details>
-      <details><summary>Смогу ли я сам менять тексты и фотографии?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>Да. Настраиваю админку так, чтобы тексты, цены и&nbsp;фото менялись без программиста, и&nbsp;показываю, как это делать.</p></div></details>
-      <details><summary>Что нужно от меня, чтобы начать?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>Рассказ о&nbsp;бизнесе и&nbsp;задаче, пара сайтов, которые вам нравятся, тексты и&nbsp;фотографии&nbsp;— если есть. Если нет, помогу собрать структуру и&nbsp;тексты по вашей информации.</p></div></details>
-      <details><summary>Вы дорабатываете готовые сайты?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>Да: правки текстов и&nbsp;блоков, вёрстка на телефонах, формы заявок, перенос на другой хостинг, ускорение. Работаю с&nbsp;WordPress, Tilda и&nbsp;1С-Битрикс.</p></div></details>
-      <details><summary>Что будет после запуска?<i aria-hidden="true"></i></summary><div class="faq-answer"><p>Передаю все доступы: сайт, домен и&nbsp;хостинг оформлены на вас. Если позже понадобятся правки, напишите&nbsp;— сделаю.</p></div></details>
-    </div>
-  </div>
-  <svg class="edge edge--top" aria-hidden="true"><use href="#edge"/></svg>
-  <svg class="edge edge--bottom" aria-hidden="true"><use href="#edge"/></svg>
-</section>
-
-<!-- ═════ Контакты ═════ -->
-<section class="section section--ink contact" id="contact" aria-labelledby="contact-title">
-  <div class="container contact-grid">
-    <div class="contact-copy">
-      <p class="eyebrow" data-reveal>Контакты</p>
-      <h2 id="contact-title" tabindex="-1" data-reveal><span>Напишите <em>Даниру.</em></span></h2>
-      <p class="lead" data-reveal>Расскажите о&nbsp;задаче&nbsp;— предложу формат и&nbsp;назову цену. Можно через форму, можно сразу в&nbsp;мессенджер.</p>
-      <div class="channels" data-reveal>
-        <a class="channel" href="https://t.me/bestysad" target="_blank" rel="noopener"><i><svg aria-hidden="true"><use href="#i-tg"/></svg></i><div><b>Telegram</b><span>@bestysad</span></div><svg aria-hidden="true"><use href="#i-out"/></svg></a>
-        <a class="channel" href="https://profi.ru/profile/NisimuraDN/" target="_blank" rel="noopener"><i aria-hidden="true">Пр</i><div><b>Профи.ру</b><span>Рейтинг 5,0 · 21 отзыв</span></div><svg aria-hidden="true"><use href="#i-out"/></svg></a>
-        <a class="channel" href="https://www.avito.ru/8216974468" target="_blank" rel="noopener"><i aria-hidden="true">Ав</i><div><b>Авито</b><span>Профиль и объявления</span></div><svg aria-hidden="true"><use href="#i-out"/></svg></a>
+  <form method="dialog" class="overture-skip"><button aria-label="Пропустить заставку" autofocus>Пропустить</button></form>
+</dialog>
+<script>
+  (() => {
+    const cover=document.getElementById('overture');
+    if (location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches || !cover.showModal) return;
+    cover.showModal();
+    setTimeout(()=>{if(cover.open)cover.close()},4800);
+  })();
+</script>
+<header class="masthead"><a class="brand" href="#start" aria-label="Daniru Hikari, в начало"><img src="assets/dh-icon.png" alt=""><span>DANIRU <b>HIKARI</b></span></a><button class="burger" type="button" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button></header>
+<main><div id="journey"><section id="start" class="scene" aria-label="Мастерская Daniru Hikari">
+  <canvas class="landscape" aria-hidden="true"></canvas>
+  <div class="intro"><h1>Ваш следующий<br>сайт создам я<span>.</span></h1><p>Дизайн и разработка сайтов под ключ</p><div class="hero-actions"><button class="primary" type="button" data-contact>Обсудить проект</button><a class="hero-works" href="#works">Смотреть работы</a></div></div>
+  <div class="guide"><img src="assets/guide-stage.webp" alt="" draggable="false"></div>
+  <article class="sheet" aria-label="Демонстрационный макет сайта выставки">
+    <img class="art" src="assets/art.jpg" alt="Мраморная скульптура, мазок киновари и японский горный пейзаж на фактурной бумаге" draggable="false">
+    <div class="paper-content"><div class="exhibit"><i aria-hidden="true"></i>Выставка</div><h2>Искусство<br><em>будущего</em></h2>
+    <a class="work-link" href="works/art-exhibition.html">Открыть работу</a>
+    <div class="case-end" hidden><p>Демонстрационный макет сайта выставки</p><a class="return" href="works/art-exhibition.html">Смотреть кейс</a><button class="back" type="button" data-start>В начало</button></div></div>
+  </article>
+  <footer><span class="seal" aria-hidden="true">光</span><button class="scroll" type="button" aria-label="Прокрутить к работе"><span class="track" aria-hidden="true"><i></i></span>Листайте к работе</button></footer>
+</section></div>
+<section class="portfolio" id="works" aria-labelledby="works-title">
+  <div class="portfolio-inner">
+    <div class="album-heading"><h2 id="works-title">Избранные <em>работы.</em></h2>
+      <div class="album-nav" role="group" aria-label="Листать работы">
+        <button type="button" data-album-step="-1" aria-label="Предыдущая работа"><span class="slide-arrow" aria-hidden="true"></span></button>
+        <span class="album-count" aria-live="polite">1 / 9</span>
+        <button type="button" data-album-step="1" aria-label="Следующая работа"><span class="slide-arrow" aria-hidden="true"></span></button>
       </div>
     </div>
-    <div class="letter" data-reveal="right">
-      <div class="letter-head"><p>В мастерскую<b>Daniru Hikari</b></p><span class="stamp" aria-hidden="true"><img src="assets/fuji-240.webp" width="240" height="240" loading="lazy" alt=""></span></div>
-      <form id="brief" novalidate>
-        <div style="display:grid;gap:20px">
-          <div class="ref" id="brief-ref" hidden><span>Ориентир: <b></b></span><button type="button" aria-label="Убрать ориентир из заявки">Убрать</button></div>
-          <fieldset class="field"><legend>Что запускаем?</legend>
-            <div class="kinds">
-              <label><input type="radio" name="kind" value="Лендинг" checked><span>Лендинг</span></label>
-              <label><input type="radio" name="kind" value="Сайт компании"><span>Сайт компании</span></label>
-              <label><input type="radio" name="kind" value="Магазин"><span>Магазин</span></label>
-              <label><input type="radio" name="kind" value="Сайт-визитка"><span>Визитка</span></label>
-              <label><input type="radio" name="kind" value="Доработка"><span>Доработка</span></label>
-              <label><input type="radio" name="kind" value="Пока не знаю"><span>Пока не знаю</span></label>
-            </div>
-          </fieldset>
-          <div class="field"><label for="brief-task">Расскажите о задаче</label>
-            <textarea class="input" id="brief-task" name="task" rows="4" maxlength="1200" required aria-describedby="brief-task-error" placeholder="Например: магазин керамики. Есть фотографии, нужен каталог с оплатой."></textarea>
-            <p class="field-error" id="brief-task-error" aria-live="polite"></p></div>
-          <div class="field"><label for="brief-reply">Как вам ответить?</label>
-            <input class="input" id="brief-reply" name="reply" type="text" maxlength="150" required aria-describedby="brief-reply-error" placeholder="Telegram, телефон или email" autocapitalize="none" spellcheck="false" autocomplete="off">
-            <p class="field-error" id="brief-reply-error" aria-live="polite"></p></div>
-          <button class="btn btn--primary btn--block" type="submit">Отправить заявку<svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <p class="letter-note">Заявку получу я, Даниру. Отвечу на указанный контакт.</p>
-        </div>
+    <div class="album-stack">
+    <article class="portfolio-case" id="art-exhibition" aria-labelledby="art-exhibition-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-exhibition.jpg" alt="Сайт выставки на ноутбуке и стоящем рядом телефоне. Кремовая афиша, мраморная скульптура и киноварный мазок." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Концепт · Выставка</p><h3 id="art-exhibition-title">Искусство <em>будущего</em></h3></div>
+        <div class="case-summary"><p>Первый экран работает как музейная афиша. На ноутбуке скульптура и название делят горизонтальный лист. На телефоне композиция собирается по вертикали и ведёт к выбору билета.</p><div class="portfolio-actions"><a class="case-read" href="works/art-exhibition.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="caraush" aria-labelledby="caraush-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-caraush.jpg" alt="Сайт Caraush Atelier на ноутбуке и телефоне. Тёмная кухня с деревянными фасадами и заголовок о корпусной мебели на заказ." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Лендинг · Мебель на заказ</p><h3 id="caraush-title">Caraush <em>Atelier</em></h3></div>
+        <div class="case-summary"><p>Лендинг мастерской корпусной мебели. Тёмный фон и тёплый свет сохраняют настроение визуализаций, а портфолио ведёт к заявке на расчёт.</p><div class="portfolio-actions"><a class="case-read" href="works/caraush.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="kardan" aria-labelledby="kardan-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-kardan.jpg" alt="Сайт ОМК на ноутбуке и телефоне. Тёмный первый экран с поиском по артикулу и фотографией обточки вала на станке." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Интернет-магазин · Опт</p><h3 id="kardan-title">ОМК. <em>Карданные валы</em></h3></div>
+        <div class="case-summary"><p>Оптовый каталог на 700 с лишним позиций. Вал находится по артикулу или марке техники, а вместо онлайн-оплаты заявка уходит менеджеру.</p><div class="portfolio-actions"><a class="case-read" href="works/kardan.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Магазин">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="burelom" aria-labelledby="burelom-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-burelom.jpg" alt="Сайт «Бурелом» на ноутбуке и телефоне. Заголовок об алмазном бурении и резке бетона рядом с буровой установкой." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Лендинг · Алмазное бурение</p><h3 id="burelom-title">Бурелом. <em>Бурение и резка</em></h3></div>
+        <div class="case-summary"><p>Лендинг услуг алмазного бурения с калькулятором. Заказчик сам прикидывает стоимость работ и отправляет заявку с техзаданием.</p><div class="portfolio-actions"><a class="case-read" href="works/burelom.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="label" aria-labelledby="label-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-label.jpg" alt="Сайт Label Sticker на ноутбуке и телефоне. Светлый первый экран с заголовком о термоэтикетках и рулонами цветных этикеток." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Сайт компании · Производство</p><h3 id="label-title">Label <em>Sticker</em></h3></div>
+        <div class="case-summary"><p>Сайт производителя термоэтикеток по техзаданию заказчика: каталог продукции, страницы под отрасли, блог и расчёт тиража.</p><div class="portfolio-actions"><a class="case-read" href="works/label.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Сайт компании">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="pharmalord" aria-labelledby="pharmalord-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-pharmalord.jpg" alt="Сайт «Фарма Лорд» на ноутбуке и телефоне. Светлый первый экран с поиском по каталогу и фотографией нитриловых перчаток." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">B2B-магазин · Медицина</p><h3 id="pharmalord-title">Фарма <em>Лорд</em></h3></div>
+        <div class="case-summary"><p>Каталог медицинских расходных материалов для клиник и аптек. Закупщик собирает заказ по списку артикулов и получает счёт.</p><div class="portfolio-actions"><a class="case-read" href="works/pharmalord.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Магазин">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="verde" aria-labelledby="verde-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-verde.jpg" alt="Сайт Verde на ноутбуке и телефоне. Заголовок об архитектурном остеклении рядом с фотографией дома с большими окнами." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Редизайн · Остекление</p><h3 id="verde-title">Verde. <em>Остекление</em></h3></div>
+        <div class="case-summary"><p>Редизайн сайта архитектурного остекления на 1С-Битрикс. Фирменные цвета сохранены, объекты и профили заказчик меняет сам.</p><div class="portfolio-actions"><a class="case-read" href="works/verde.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Сайт компании">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="uuprof" aria-labelledby="uuprof-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-uuprof.jpg" alt="Сайт «СтройКапитал» на ноутбуке и телефоне. Зелёный блок с заголовком о домах из бруса и фотография деревянного дома." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Доработка · Строительство</p><h3 id="uuprof-title">Строй<em>Капитал</em></h3></div>
+        <div class="case-summary"><p>Доработка действующего сайта на Tilda: страницы ипотечных программ и блог в стиле существующего дизайна.</p><div class="portfolio-actions"><a class="case-read" href="works/uuprof.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Сайт компании">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    <article class="portfolio-case" id="design-conference" aria-labelledby="design-conference-title">
+      <img class="case-pair" width="1536" height="1024" src="assets/paired-conference.jpg" alt="Сайт конференции на ноутбуке и телефоне. На чёрном фоне — наборный заголовок, зелёный VR-шлем и кнопка регистрации." loading="lazy" decoding="async">
+      <div class="case-notes">
+        <div><p class="case-type">Концепт · Конференция</p><h3 id="design-conference-title">Дизайн. Технологии. <em>Будущее.</em></h3></div>
+        <div class="case-summary"><p>Пиксельный шрифт и зелёный VR-шлем задают характер конференции. На обоих экранах цвет связывает главный образ с кнопкой регистрации.</p><div class="portfolio-actions"><a class="case-read" href="works/design-conference.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
+      </div>
+    </article>
+    </div>
+  </div>
+</section>
+<section class="client-letter" id="client-note" aria-labelledby="client-note-title">
+  <div class="client-letter-inner">
+    <div class="letter-heading"><p class="note-label">После запуска</p><h2 id="client-note-title">Слово<br><em>клиенту.</em></h2>
+      <div class="profi-facts" role="group" aria-label="Отзывы на Профи.ру">
+        <p class="profi-fact"><b>5,0</b><span>рейтинг на&nbsp;Профи.ру</span></p>
+        <p class="profi-fact"><b>21</b><span>отзыв от&nbsp;клиентов</span></p>
+        <a class="profi-link" href="https://profi.ru/profile/NisimuraDN/" target="_blank" rel="noopener noreferrer">Все отзывы на Профи.ру</a>
+      </div>
+    </div>
+    <div class="letter-slider" aria-label="Отзывы клиентов с Профи.ру" aria-roledescription="карусель" role="region" tabindex="0">
+      <div class="letter-stack" id="review-stack">
+        <figure class="review-paper review-ticket is-long" role="group" aria-roledescription="слайд" aria-label="1 из 21">
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 30 ноября 2026</figcaption>
+          <blockquote>«Сайт выглядит именно так, как я и хотела - прекрасно! В процессе работы все мои пожелания были выполнены, на все вопросы получала быстрые ответы, все отлично функционирует и находится на своих местах. Очень понравился творческий подход, выдержка и позитивное общение, так как я не была самым легким клиентом)»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Вера Константиновна Могылдя</b> · Корпоративный сайт</span><a class="review-case" href="works/caraush.html">Кейс Caraush Atelier</a></div>
+        </figure>
+        <figure class="review-paper review-pottery is-medium" role="group" aria-roledescription="слайд" aria-label="2 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 8 сентября 2026</figcaption>
+          <blockquote>«Понравилось вообще всё! Данил сделал сайт, очень логичный, удобный и красивый!<br>Все фишки что хотели, сделал без вопросов, большой профессионал с чувством прекрасного 🤘❣️ рекомендую !!!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Ольга</b> · Landing page · Tilda · 25&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-photo is-long" role="group" aria-roledescription="слайд" aria-label="3 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 19 сентября 2026</figcaption>
+          <blockquote>«Отличный специалист! Помог отредактировать и оформить лендинг настольной игры о вине: быстро разобрался в задаче, предложил варианты визуальных решений, учёл все пожелания. Дизайн получился стильным, понятным и хорошо передаёт атмосферу игры. Очень комфортная коммуникация и качественный результат! Спасибо!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Мария</b> · Landing page · Доработка · Tilda</span></div>
+        </figure>
+        <figure class="review-paper review-ticket" role="group" aria-roledescription="слайд" aria-label="4 из 21" aria-hidden="true" inert>
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 29 ноября 2026</figcaption>
+          <blockquote>«Профессионально реализовал мои требования. Бюджет был очень адекватным качеству работы»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Сергей Владимирович</b> · Landing page</span></div>
+        </figure>
+        <figure class="review-paper review-pottery is-medium" role="group" aria-roledescription="слайд" aria-label="5 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 30 августа 2026</figcaption>
+          <blockquote>«Все отлично. Сайт сделали очень быстро, Данил всегда был на связи и отвечал на все вопросы. Настроили интернет магазин/все интеграции. Большое спасибо !)»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Юлия</b> · Интернет-магазин · Tilda</span></div>
+        </figure>
+        <figure class="review-paper review-photo is-medium" role="group" aria-roledescription="слайд" aria-label="6 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 30 октября 2026</figcaption>
+          <blockquote>«Прекрасный специалист. Выполнил свою работу максимально быстро, всегда был на связи, приятно было общаться.»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Залина</b> · Программисты · 12&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-ticket" role="group" aria-roledescription="слайд" aria-label="7 из 21" aria-hidden="true" inert>
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 20 октября 2026</figcaption>
+          <blockquote>«Шикарный дизайн, быстро отработал, был постоянно на связи»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Варвара</b> · Корпоративный сайт · Tilda</span></div>
+        </figure>
+        <figure class="review-paper review-pottery" role="group" aria-roledescription="слайд" aria-label="8 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 30 ноября 2026</figcaption>
+          <blockquote>«Быстро ,четко , рекомендую»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Андрей</b> · Корпоративный сайт · WordPress</span></div>
+        </figure>
+        <figure class="review-paper review-photo" role="group" aria-roledescription="слайд" aria-label="9 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 16 сентября 2026</figcaption>
+          <blockquote>«Классно все сделал<br>Стильно и быстро<br>Комедия»<p class="review-reply"><b>Даниру:</b> наверное не комедия, а качественно)</p></blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Максим</b> · Landing page · 15&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-ticket" role="group" aria-roledescription="слайд" aria-label="10 из 21" aria-hidden="true" inert>
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 3 сентября 2026</figcaption>
+          <blockquote>«Отличный специалист, выполнил задачу быстро и четко по ТЗ. Плюсом проконсультировал и дал рекомендации»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Нина</b> · Корпоративный сайт · WordPress · 5&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-pottery" role="group" aria-roledescription="слайд" aria-label="11 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 21 сентября 2026</figcaption>
+          <blockquote>«Всё супер, работы выполнены оперативно и качественно!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Илья</b> · Дизайн лендингов · 30&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-photo is-medium" role="group" aria-roledescription="слайд" aria-label="12 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 6 октября 2026</figcaption>
+          <blockquote>«Сотрудничеством с Даниру остался доволен, намеченная работа была выполнена в полном объёме, всё замечательно!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Koнстантин</b> · SEO · 10&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-ticket" role="group" aria-roledescription="слайд" aria-label="13 из 21" aria-hidden="true" inert>
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 6 сентября 2026</figcaption>
+          <blockquote>«Специалист оперативно приступил к задаче, проконсультировал и дал рекомендации! Буду обращаться снова»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Василина</b> · Интернет-магазин · Доработка · Tilda</span></div>
+        </figure>
+        <figure class="review-paper review-pottery" role="group" aria-roledescription="слайд" aria-label="14 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 27 октября 2026</figcaption>
+          <blockquote>«Отличный специалтст! Все четко и очень оперативно что и было нам нужно.»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Светлана Валерьевна</b> · SEO-аудит · 3&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-photo" role="group" aria-roledescription="слайд" aria-label="15 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 14 октября 2026</figcaption>
+          <blockquote>«Быстро. Надежно. Профессионально»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Григорий</b> · Корпоративный сайт · Доработка · Tilda · 5&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-ticket" role="group" aria-roledescription="слайд" aria-label="16 из 21" aria-hidden="true" inert>
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 7 октября 2026</figcaption>
+          <blockquote>«Все хорошо, сайт работает.»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Святослав</b> · Сайт-визитка · 30&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-pottery is-medium" role="group" aria-roledescription="слайд" aria-label="17 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 8 декабря 2025</figcaption>
+          <blockquote>«Специалист оперативно взял задачу, выронил в срок. Все четко в таблице расписал, подробно ответил на мои вопросы.<br>Я довольна! Рекомендую!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Алла</b> · Корпоративный сайт · 3&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-photo" role="group" aria-roledescription="слайд" aria-label="18 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 8 сентября 2026</figcaption>
+          <blockquote>«Выполнено быстро, четко , как договаривались»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Алена</b> · Вёрстка email · 2&nbsp;000&nbsp;₽</span></div>
+        </figure>
+        <figure class="review-paper review-ticket" role="group" aria-roledescription="слайд" aria-label="19 из 21" aria-hidden="true" inert>
+          <i class="ticket-stub" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 27 декабря 2025</figcaption>
+          <blockquote>«быстро связались и обсудили задачу<br>заказ был сделан оперативно и качественно<br>всем советую!!!!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>настя</b> · Адаптивная вёрстка</span></div>
+        </figure>
+        <figure class="review-paper review-pottery" role="group" aria-roledescription="слайд" aria-label="20 из 21" aria-hidden="true" inert>
+          <i class="tag-grommet" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 4 января 2026</figcaption>
+          <blockquote>«Крутой парень , все быстро сделал , всем рекомендую !!!»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Максим</b> · Корпоративный сайт</span></div>
+        </figure>
+        <figure class="review-paper review-photo" role="group" aria-roledescription="слайд" aria-label="21 из 21" aria-hidden="true" inert>
+          <i class="contact-print" aria-hidden="true"></i>
+          <figcaption>Профи.ру · 8 августа 2026</figcaption>
+          <blockquote>«Выполнена задача за 10 минут»</blockquote>
+          <div class="review-credit"><span class="note-seal" aria-hidden="true">光</span><span><b>Полина</b> · Корпоративный сайт · WordPress · 1&nbsp;000&nbsp;₽</span></div>
+        </figure>
+      </div>
+      <div class="review-controls">
+        <button type="button" data-review-step="-1" aria-label="Предыдущий отзыв" aria-controls="review-stack"><span class="slide-arrow" aria-hidden="true"></span></button>
+        <span class="review-position" aria-live="polite" aria-atomic="true">1 из 21</span>
+        <button type="button" data-review-step="1" aria-label="Следующий отзыв" aria-controls="review-stack"><span class="slide-arrow" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="work-album" id="approach" aria-labelledby="approach-title">
+  <div class="bound-cover">
+    <img loading="lazy" decoding="async" src="assets/bound-album.jpg" alt="Рабочий альбом в красном переплёте на столе с кистью и краской" width="1536" height="1024">
+    <div><p class="album-byline">Рабочий альбом Daniru Hikari</p><h2 id="approach-title" tabindex="-1">Как рождается <em>сайт.</em></h2>
+    <button type="button" data-open-leaf>Раскрыть альбом</button></div>
+  </div>
+  <div class="book-leaf" id="open-leaf" tabindex="-1" data-sheet="0" data-notes="true" aria-labelledby="leaf-heading">
+    <div class="album-intro"><p class="album-byline">Из мастерской · Концепт выставки</p>
+      <h3 id="leaf-heading">Искусство <em>будущего.</em></h3><p class="album-copy">На ноутбуке название и скульптура стоят рядом. На телефоне скульптура встречает зрителя первой. Перелистните, чтобы рассмотреть каждый экран.</p>
+<p class="album-copy" hidden>Сдвигаю скульптуру вправо. На свободном поле слева помещаются название и даты, а в верхней строке — билет.</p>
+<p class="album-copy" hidden>На узком экране меняю порядок. Сначала зритель видит лицо, затем название, а под ним — кнопку билета.</p>
+      <div class="album-tabs" role="group" aria-label="Листы рабочего альбома"><button type="button" data-album-page="0" aria-pressed="true">Образ</button>
+<button type="button" data-album-page="1" aria-pressed="false">Композиция</button>
+<button type="button" data-album-page="2" aria-pressed="false">Телефон</button></div>
+      <button class="album-pencil" type="button" aria-pressed="true">Пометки на полях</button>
+    </div>
+    <div class="album-prints"><figure class="album-plate"><div class="album-mount"><img width="1536" height="1024" loading="lazy" decoding="async" src="assets/paired-exhibition.jpg" alt="Афиша выставки на ноутбуке и телефоне рядом"><i aria-hidden="true"></i></div><figcaption><b>Афиша на двух экранах</b><p class="album-note">Один и тот же бордовый акцент помогает узнать выставку на обоих экранах.</p></figcaption></figure>
+<figure class="album-plate" hidden><div class="album-mount comparison"><img width="999" height="638" loading="lazy" decoding="async" src="assets/exhibition-desktop-detail.jpg" alt="Афиша с названием слева и скульптурой справа"><div class="layout-trace" aria-hidden="true"><span class="trace-nav">Меню выставки</span><b class="trace-ticket">Билет</b><b class="trace-title">Название<br>выставки</b><span class="trace-date">Даты и место</span><span class="trace-art">Скульптура</span></div><i aria-hidden="true"></i><div class="comparison-rule" aria-hidden="true"><b></b></div><input class="comparison-range" type="range" min="0" max="100" value="46" aria-label="Сравнить схему и макет афиши" aria-valuetext="Схема занимает 46%"></div><figcaption><b>От схемы к афише</b><p class="compare-hint">Сдвиньте границу, чтобы сравнить схему и готовый экран.</p><p class="album-note">Слева — свободное поле для чтения. Бордовый цвет связывает крупное название с маленькой кнопкой справа.</p></figcaption></figure>
+<figure class="album-plate" hidden><div class="album-mount"><img width="267" height="567" loading="lazy" decoding="async" src="assets/exhibition-mobile-detail.jpg" alt="Мобильная афиша со скульптурой, названием и кнопкой билета"><i aria-hidden="true"></i></div><figcaption><b>Путь к билету</b><p class="album-note">На телефоне кнопка переходит под название. Взгляд движется сверху вниз одним коротким маршрутом.</p></figcaption></figure>
+      <div class="album-links"><a href="works/art-exhibition.html">Посмотреть кейс</a><button type="button" class="turn-leaf">Следующий лист</button></div>
+    </div>
+  </div>
+</section>
+<div class="closing-edition"><div class="book-closing">
+<section class="book-formats" id="services" data-print="landing" aria-labelledby="services-title">
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><defs>
+    <linearGradient id="fude-wood"><stop stop-color="#473124"/><stop offset=".22" stop-color="#ac7950"/><stop offset=".44" stop-color="#deb47a"/><stop offset=".63" stop-color="#aa794f"/><stop offset="1" stop-color="#553929"/></linearGradient>
+    <linearGradient id="fude-hair" x2=".22" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#eed5a4"/><stop offset=".36" stop-color="#c4a076"/><stop offset=".62" stop-color="#77372c"/><stop offset=".81" stop-color="#c2583e"/><stop offset="1" stop-color="#a32d26"/></linearGradient>
+    <symbol id="format-fude" viewBox="0 0 24 148">
+      <path d="M11 13C6 9 9 2 12 2c4 0 6 8 1 11" fill="none" stroke="#b48761" stroke-width="1.5"/>
+      <path d="M8 12q4-2 8 0l2 91q-6 4-12 0z" fill="url(#fude-wood)" stroke="#402c21" stroke-width=".6"/>
+      <path d="M9.5 21l-.8 69m4-63 .7 39m.5 5 .6 22" fill="none" stroke="#513526" opacity=".45" stroke-width=".7"/>
+      <path d="M8 13h8v5H8zm-1 81h10l1 13q-6 3-12 0z" fill="#382724"/>
+      <path d="M7 96h10m-10 3h10m-11 6h12" stroke="#bd976c" stroke-width="1"/>
+      <path d="M6 108q6 2 12 0c5 16-4 31-10 38 4-13-9-21-2-38Z" fill="url(#fude-hair)"/>
+      <path d="M8 110c-3 13 6 18 1 31m5-30c2 11-1 19-3 23m6-22c1 9-1 13-3 17" fill="none" stroke="#563a32" opacity=".65" stroke-width=".75"/>
+    </symbol>
+  </defs></svg>
+  <div class="book-index"><p class="eyebrow">Оглавление проектов</p><h2 id="services-title" tabindex="-1">Что вы <em>запускаете?</em></h2><fieldset class="book-tabs" id="format-picker"><legend>Выбрать формат сайта</legend>
+      <label><input type="radio" name="format" value="landing" checked><span>Лендинг</span></label>
+      <label><input type="radio" name="format" value="store"><span>Магазин</span></label>
+      <label><input type="radio" name="format" value="company"><span>Сайт компании</span></label>
+      <label><input type="radio" name="format" value="profile"><span>Визитка</span></label>
+      <i class="format-brush" aria-hidden="true"><svg viewBox="0 0 24 148" focusable="false"><use href="#format-fude"/></svg></i>
+    </fieldset><a class="prices-link" href="prices.html">Цены и сроки →</a></div>
+  <div class="folio-stack"><div class="format-leaf">
+    <div class="mobile-format-head" role="group" aria-label="Листать форматы сайтов">
+      <i class="format-brush-mini" aria-hidden="true"><svg viewBox="0 0 24 148" focusable="false"><use href="#format-fude"/></svg></i>
+      <div class="mobile-format-label" aria-live="polite" aria-atomic="true"><span class="mobile-format-count">1 / 4</span><strong class="mobile-format-title">Лендинг</strong></div>
+      <button type="button" data-turn="-1" aria-label="Предыдущий формат"><span class="slide-arrow" aria-hidden="true"></span></button>
+      <button type="button" data-turn="1" aria-label="Следующий формат"><span class="slide-arrow" aria-hidden="true"></span></button>
+    </div>
+    <figure class="book-proof" ><img width="625" height="625" loading="lazy" decoding="async" src="assets/author-landing-625.webp" alt="Даниру собирает театральную афишу с маской но" draggable="false" srcset="assets/author-landing-480.webp 480w, assets/author-landing-625.webp 625w" sizes="(max-width: 767px) 86vw, (max-width: 1400px) 39vw, 560px"><figcaption class="format-piece">Афиша спектакля</figcaption></figure><figure class="book-proof" hidden><img width="625" height="625" loading="lazy" decoding="async" src="assets/author-store-625.webp" alt="Даниру фотографирует синий кувшин для каталога" draggable="false" srcset="assets/author-store-480.webp 480w, assets/author-store-625.webp 625w" sizes="(max-width: 767px) 86vw, (max-width: 1400px) 39vw, 560px"><figcaption class="format-piece">Мастерская керамики</figcaption></figure><figure class="book-proof" hidden><img width="625" height="625" loading="lazy" decoding="async" src="assets/author-company-625.webp" alt="Даниру рассматривает архитектурный макет и планы бюро" draggable="false" srcset="assets/author-company-480.webp 480w, assets/author-company-625.webp 625w" sizes="(max-width: 767px) 86vw, (max-width: 1400px) 39vw, 560px"><figcaption class="format-piece">Архитектурное бюро</figcaption></figure><figure class="book-proof" hidden><img width="625" height="625" loading="lazy" decoding="async" src="assets/author-profile-625.webp" alt="Даниру отбирает отпечатки для портфолио фотографа" draggable="false" srcset="assets/author-profile-480.webp 480w, assets/author-profile-625.webp 625w" sizes="(max-width: 767px) 86vw, (max-width: 1400px) 39vw, 560px"><figcaption class="format-piece">Портфолио фотографа</figcaption></figure><div class="client-route"><p>Маршрут посетителя</p><ol><li><button type="button" aria-pressed="true" aria-controls="route-detail">Увидеть афишу</button></li><li><button type="button" aria-pressed="false" aria-controls="route-detail">Выбрать сеанс</button></li><li><button type="button" aria-pressed="false" aria-controls="route-detail">Купить билет</button></li></ol><p id="route-detail" aria-live="polite">Название спектакля, дата и место собраны на одной афише.</p></div><details class="format-terms" id="terms">
+      <summary>Что входит в работу</summary>
+      <dl aria-live="polite">
+        <div><dt>Моя часть</dt><dd>Структура страницы, дизайн, сборка и форма заявки.</dd></div>
+        <div><dt>От вас</dt><dd>Описание предложения, фотографии и контакт для заявок.</dd></div>
+        <div><dt>На выходе</dt><dd>Лендинг для телефона и компьютера, доступ к редактированию.</dd></div>
+        <div><dt>Как считаем цену</dt><dd>По объёму контента, анимации и подключениям формы.</dd></div>
+      </dl>
+    </details>
+    <div class="book-actions"><button class="folio-order btn-primary" type="button" data-contact data-kind="Лендинг">Обсудить лендинг</button>
+    <button class="btn-secondary" type="button" data-contact data-kind="Пока не знаю">Помогите выбрать</button></div></div></div>
+</section>
+<section class="book-contact" id="contact" aria-labelledby="brief-heading"><div class="postcard">
+  <figure class="pocket"><div class="hanging-scroll"><i class="scroll-cord" aria-hidden="true"></i><div class="pocket-print"><img width="900" height="900" loading="lazy" decoding="async" src="assets/fuji-900.webp" alt="Гравюра Фудзи с красным солнцем" srcset="assets/fuji-240.webp 240w, assets/fuji-480.webp 480w, assets/fuji-900.webp 900w" sizes="(max-width: 767px) 19vw, (max-width: 1200px) 33vw, 420px"><span aria-hidden="true">光</span></div></div><div class="outgoing-envelope" aria-hidden="true"><span>Даниру Хикари</span><b></b><i>光</i></div></figure>
+  <div class="letter-desk"><h2 id="brief-heading" tabindex="-1">Напишите <em>Даниру.</em></h2><div class="contact-platforms" aria-label="Площадки для связи"><a href="https://t.me/bestysad" target="_blank" rel="noopener noreferrer">Telegram</a><a href="https://profi.ru/profile/NisimuraDN/" target="_blank" rel="noopener noreferrer">Профи.ру</a><a href="https://www.avito.ru/8216974468" target="_blank" rel="noopener noreferrer">Авито</a></div><div class="letter-paper"><div class="letter-address"><span>В мастерскую <b>Daniru Hikari</b></span><i class="project-stamp" aria-hidden="true"></i></div><form id="project-form">
+        <div class="brief-reference" hidden><span>Ориентир: <strong></strong></span><button type="button" aria-label="Убрать работу из заявки">Убрать</button></div>
+        <div class="letter-kind"><label for="letter-format" id="letter-format-label">Формат</label><div class="kind-picker"><select name="kind" id="letter-format" aria-label="Формат проекта"><option>Лендинг</option><option>Магазин</option><option>Сайт компании</option><option value="Сайт-визитка">Визитка</option><option>Пока не знаю</option></select></div></div>
+        <label class="field-label" for="brief">Что хотите запустить?</label><textarea id="brief" name="task" rows="3" maxlength="1200" required aria-describedby="brief-error" placeholder="Например, магазин керамики. Есть фотографии, нужен каталог с оплатой."></textarea>
+        <p class="field-error" id="brief-error" aria-live="polite"></p>
+        <label class="field-label" for="reply-to">Как вам ответить?</label><input id="reply-to" name="reply" type="text" maxlength="150" required aria-describedby="reply-to-error" placeholder="Ваш Telegram, email или телефон" autocapitalize="none" spellcheck="false">
+        <p class="field-error" id="reply-to-error" aria-live="polite"></p>
+        <p class="route-note">На следующем шаге можно проверить и отправить заявку.</p>
+        <button class="brief-submit btn-primary" type="submit">Проверить текст</button>
       </form>
-      <div class="letter-done" id="brief-done" tabindex="-1" hidden>
-        <h3><span class="hanko" aria-hidden="true">光</span><span id="done-title"></span></h3>
-        <p id="done-text"></p>
-        <pre id="done-message" hidden></pre>
-        <div class="row"><a class="btn btn--primary" id="done-tg" target="_blank" rel="noopener" hidden>Открыть Telegram<svg class="arrow" aria-hidden="true"><use href="#i-out"/></svg></a><button class="link" type="button" id="done-copy" hidden>Скопировать текст</button><button class="link" type="button" id="done-new">Написать ещё</button></div>
-        <p class="status" id="done-status" role="status"></p>
+      <div class="brief-review" hidden><p class="review-summary"></p><p class="delivery-note">Заявку получу я, Даниру. Ответ отправлю на указанный вами контакт.</p><div class="review-actions"><button type="button" class="brief-submit btn-primary" id="send-request">Оставить заявку</button><a class="text-action" target="_blank" rel="noopener noreferrer" id="deliver">Написать в Telegram</a><button class="text-action" type="button" id="edit-brief">Изменить текст</button></div><button class="text-action copy-message" type="button" id="copy-message">Скопировать текст</button><p class="status" role="status"></p></div><div id="request-receipt" tabindex="-1" hidden><b>Заявка принята</b><p></p><button class="text-action" type="button" id="new-request">Написать ещё</button></div></div></div>
+</div></section></div></div></main>
+<div class="closing-edition"><footer class="site-footer">
+  <div class="section-frame footer-layout">
+    <a class="brand" href="#start" aria-label="Daniru Hikari, в начало"><img src="assets/dh-mark.svg" alt="" width="44" height="44"><span>DANIRU <b>HIKARI</b></span></a>
+    <nav aria-label="Разделы в подвале"><a href="#works">Работы</a><a href="#approach">Как работаю</a><a href="#services">Форматы</a><a href="#client-note">Отзывы</a><a href="prices.html">Цены и сроки</a><a href="#contact">Контакты</a></nav>
+    <a class="footer-contact" href="https://t.me/bestysad">Telegram · @bestysad</a>
+    <small>© 2026 Daniru Hikari</small>
+  </div>
+</footer></div>
+<dialog id="site-menu" aria-label="Меню сайта" data-preview="start">
+  <div class="menu-shell">
+    <div class="menu-bar"><div class="brand"><img src="assets/dh-icon.png" alt=""><span>DANIRU <b>HIKARI</b></span></div><form method="dialog"><button class="dismiss" autofocus aria-label="Закрыть меню"></button></form></div>
+    <div class="menu-body">
+      <nav aria-label="Разделы сайта" class="menu-routes">
+        <button type="button" data-start data-preview="start">Главная</button>
+        <button type="button" data-work data-preview="work">Работы</button>
+        <button type="button" data-approach data-preview="approach">Мой подход</button>
+        <button type="button" data-services data-preview="services">Форматы сайтов</button>
+        <button type="button" data-contact data-preview="contact">Обсудить проект</button>
+      </nav>
+      <div class="menu-print" aria-hidden="true">
+        <div class="moon-window"><div class="plate plate-start"></div><div class="plate plate-work"></div><div class="plate plate-approach"><i></i><i></i><i></i></div><div class="plate plate-services"><img class="menu-logo" src="assets/dh-full.png" alt=""></div><div class="plate plate-contact"></div></div>
+        <span class="print-seal">光</span>
       </div>
     </div>
   </div>
-</section>
-</main>
-
-<footer class="site-footer" data-parallax>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-about"><a class="brand" href="#top" aria-label="Daniru Hikari, в начало"><img src="assets/dh-mark.svg" width="40" height="40" loading="lazy" alt=""><span>DANIRU <b>HIKARI</b></span></a><p>Дизайн и&nbsp;разработка сайтов под&nbsp;ключ. Лендинги, сайты компаний, интернет-магазины, доработка.</p></div>
-      <nav aria-label="Разделы в подвале"><h4>Сайт</h4><ul><li><a href="#works">Работы</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#process">Как работаю</a></li><li><a href="#formats">Форматы</a></li><li><a href="prices.html">Цены и сроки</a></li><li><a href="#faq">Вопросы</a></li></ul></nav>
-      <div><h4>Связаться</h4><ul><li><a href="https://t.me/bestysad" target="_blank" rel="noopener">Telegram · @bestysad</a></li><li><a href="https://profi.ru/profile/NisimuraDN/" target="_blank" rel="noopener">Профи.ру</a></li><li><a href="https://www.avito.ru/8216974468" target="_blank" rel="noopener">Авито</a></li><li><a href="#contact" data-contact>Оставить заявку</a></li></ul></div>
-    </div>
-    <p class="footer-word" aria-hidden="true">DANIRU <em>HIKARI</em></p>
-    <div class="footer-base"><span>© 2026 Daniru Hikari</span><span>Сделано в собственной мастерской</span></div>
-  </div>
-</footer>
-
-<!-- ═════ Разворот кейса ═════ -->
-<dialog class="case" id="case" aria-labelledby="case-title">
-  <div class="case-media" id="case-media"></div>
-  <div class="case-info">
-    <div class="case-nav"><button type="button" data-case-step="-1" aria-label="Предыдущая работа"><svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button><span id="case-count"></span><button type="button" data-case-step="1" aria-label="Следующая работа"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
-    <button class="case-close" type="button" aria-label="Закрыть кейс"></button>
-    <div class="case-body" id="case-body"></div>
-    <div class="case-foot" id="case-foot"></div>
-  </div>
 </dialog>
-
-<!-- ═════ Меню ═════ -->
-<dialog class="menu" id="menu" aria-label="Меню сайта">
-  <div class="menu-bar"><span class="brand"><img src="assets/dh-mark.svg" width="40" height="40" loading="lazy" alt=""><span>DANIRU <b>HIKARI</b></span></span><button class="menu-close" type="button" aria-label="Закрыть меню"></button></div>
-  <nav aria-label="Разделы сайта">
-    <a href="#works" style="--i:0"><small>01</small>Работы</a>
-    <a href="#reviews" style="--i:1"><small>02</small>Отзывы</a>
-    <a href="#process" style="--i:2"><small>03</small>Как работаю</a>
-    <a href="#formats" style="--i:3"><small>04</small>Форматы</a>
-    <a href="prices.html" style="--i:4"><small>05</small>Цены и сроки</a>
-    <a href="#contact" style="--i:5"><small>06</small>Контакты</a>
-  </nav>
-  <div class="menu-foot"><a class="btn btn--primary" href="#contact">Обсудить проект</a><a class="btn btn--ghost" href="https://t.me/bestysad" target="_blank" rel="noopener">Telegram</a></div>
-</dialog>
-</body>
-</html>
+</body></html>
