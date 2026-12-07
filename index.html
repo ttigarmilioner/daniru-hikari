@@ -2,10 +2,10 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#141310"><title>Daniru Hikari — дизайн и разработка сайтов</title>
+  <meta name="theme-color" content="#141310"><link rel="icon" href="assets/dh-icon.png"><title>Daniru Hikari — дизайн и разработка сайтов</title>
   <meta name="description" content="Интерактивная мастерская Daniru Hikari. Дизайн и разработка сайтов под ключ.">
   <script>if("IntersectionObserver" in window)document.documentElement.classList.add("stage-materials")</script>
-  <script defer src="home-study.js"></script><script defer src="scene.js?v=client-works"></script><script defer src="motion.js?v=book-home"></script>
+  <script defer src="home-study.js"></script><script defer src="scene.js?v=menu-reviews"></script><script defer src="motion.js?v=book-home"></script>
 <script defer src="entrances.js"></script><link rel="stylesheet" href="classic-home.css"><link rel="stylesheet" href="closing-edition.css"><link rel="stylesheet" href="additions.css"></head>
 <body>
 <dialog id="overture" aria-label="Открытие мастерской Daniru Hikari">
@@ -20,7 +20,9 @@
 <script>
   (() => {
     const cover=document.getElementById('overture');
-    if (location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches || !cover.showModal) return;
+    let seen=false;
+    try{seen=sessionStorage.getItem('hikari-overture')==='1';sessionStorage.setItem('hikari-overture','1')}catch{}
+    if (seen || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches || !cover.showModal) return;
     cover.showModal();
     setTimeout(()=>{if(cover.open)cover.close()},4800);
   })();
@@ -41,20 +43,14 @@
 <section class="portfolio" id="works" aria-labelledby="works-title">
   <div class="portfolio-inner">
     <div class="album-heading"><h2 id="works-title">Избранные <em>работы.</em></h2>
+      <div class="album-tools"><a class="all-works" href="works.html" data-brief-works='{"burelom":["Бурелом. Бурение и резка","Лендинг"],"pharmalord":["Фарма Лорд","Магазин"],"verde":["Verde. Остекление","Сайт компании"],"uuprof":["СтройКапитал","Сайт компании"],"art-exhibition":["Искусство будущего","Лендинг"],"design-conference":["Дизайн. Технологии. Будущее.","Лендинг"]}'>Все работы <span>9</span></a>
       <div class="album-nav" role="group" aria-label="Листать работы">
         <button type="button" data-album-step="-1" aria-label="Предыдущая работа"><span class="slide-arrow" aria-hidden="true"></span></button>
-        <span class="album-count" aria-live="polite">1 / 9</span>
+        <span class="album-count" aria-live="polite">1 / 3</span>
         <button type="button" data-album-step="1" aria-label="Следующая работа"><span class="slide-arrow" aria-hidden="true"></span></button>
-      </div>
+      </div></div>
     </div>
     <div class="album-stack">
-    <article class="portfolio-case" id="art-exhibition" aria-labelledby="art-exhibition-title">
-      <img class="case-pair" width="1536" height="1024" src="assets/paired-exhibition.jpg" alt="Сайт выставки на ноутбуке и стоящем рядом телефоне. Кремовая афиша, мраморная скульптура и киноварный мазок." loading="lazy" decoding="async">
-      <div class="case-notes">
-        <div><p class="case-type">Концепт · Выставка</p><h3 id="art-exhibition-title">Искусство <em>будущего</em></h3></div>
-        <div class="case-summary"><p>Первый экран работает как музейная афиша. На ноутбуке скульптура и название делят горизонтальный лист. На телефоне композиция собирается по вертикали и ведёт к выбору билета.</p><div class="portfolio-actions"><a class="case-read" href="works/art-exhibition.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
-      </div>
-    </article>
     <article class="portfolio-case" id="caraush" aria-labelledby="caraush-title">
       <img class="case-pair" width="1536" height="1024" src="assets/paired-caraush.jpg" alt="Сайт Caraush Atelier на ноутбуке и телефоне. Тёмная кухня с деревянными фасадами и заголовок о корпусной мебели на заказ." loading="lazy" decoding="async">
       <div class="case-notes">
@@ -69,46 +65,11 @@
         <div class="case-summary"><p>Оптовый каталог на 700 с лишним позиций. Вал находится по артикулу или марке техники, а вместо онлайн-оплаты заявка уходит менеджеру.</p><div class="portfolio-actions"><a class="case-read" href="works/kardan.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Магазин">Обсудить похожий сайт</button></div></div>
       </div>
     </article>
-    <article class="portfolio-case" id="burelom" aria-labelledby="burelom-title">
-      <img class="case-pair" width="1536" height="1024" src="assets/paired-burelom.jpg" alt="Сайт «Бурелом» на ноутбуке и телефоне. Заголовок об алмазном бурении и резке бетона рядом с буровой установкой." loading="lazy" decoding="async">
-      <div class="case-notes">
-        <div><p class="case-type">Лендинг · Алмазное бурение</p><h3 id="burelom-title">Бурелом. <em>Бурение и резка</em></h3></div>
-        <div class="case-summary"><p>Лендинг услуг алмазного бурения с калькулятором. Заказчик сам прикидывает стоимость работ и отправляет заявку с техзаданием.</p><div class="portfolio-actions"><a class="case-read" href="works/burelom.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
-      </div>
-    </article>
     <article class="portfolio-case" id="label" aria-labelledby="label-title">
       <img class="case-pair" width="1536" height="1024" src="assets/paired-label.jpg" alt="Сайт Label Sticker на ноутбуке и телефоне. Светлый первый экран с заголовком о термоэтикетках и рулонами цветных этикеток." loading="lazy" decoding="async">
       <div class="case-notes">
         <div><p class="case-type">Сайт компании · Производство</p><h3 id="label-title">Label <em>Sticker</em></h3></div>
         <div class="case-summary"><p>Сайт производителя термоэтикеток по техзаданию заказчика: каталог продукции, страницы под отрасли, блог и расчёт тиража.</p><div class="portfolio-actions"><a class="case-read" href="works/label.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Сайт компании">Обсудить похожий сайт</button></div></div>
-      </div>
-    </article>
-    <article class="portfolio-case" id="pharmalord" aria-labelledby="pharmalord-title">
-      <img class="case-pair" width="1536" height="1024" src="assets/paired-pharmalord.jpg" alt="Сайт «Фарма Лорд» на ноутбуке и телефоне. Светлый первый экран с поиском по каталогу и фотографией нитриловых перчаток." loading="lazy" decoding="async">
-      <div class="case-notes">
-        <div><p class="case-type">B2B-магазин · Медицина</p><h3 id="pharmalord-title">Фарма <em>Лорд</em></h3></div>
-        <div class="case-summary"><p>Каталог медицинских расходных материалов для клиник и аптек. Закупщик собирает заказ по списку артикулов и получает счёт.</p><div class="portfolio-actions"><a class="case-read" href="works/pharmalord.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Магазин">Обсудить похожий сайт</button></div></div>
-      </div>
-    </article>
-    <article class="portfolio-case" id="verde" aria-labelledby="verde-title">
-      <img class="case-pair" width="1536" height="1024" src="assets/paired-verde.jpg" alt="Сайт Verde на ноутбуке и телефоне. Заголовок об архитектурном остеклении рядом с фотографией дома с большими окнами." loading="lazy" decoding="async">
-      <div class="case-notes">
-        <div><p class="case-type">Редизайн · Остекление</p><h3 id="verde-title">Verde. <em>Остекление</em></h3></div>
-        <div class="case-summary"><p>Редизайн сайта архитектурного остекления на 1С-Битрикс. Фирменные цвета сохранены, объекты и профили заказчик меняет сам.</p><div class="portfolio-actions"><a class="case-read" href="works/verde.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Сайт компании">Обсудить похожий сайт</button></div></div>
-      </div>
-    </article>
-    <article class="portfolio-case" id="uuprof" aria-labelledby="uuprof-title">
-      <img class="case-pair" width="1536" height="1024" src="assets/paired-uuprof.jpg" alt="Сайт «СтройКапитал» на ноутбуке и телефоне. Зелёный блок с заголовком о домах из бруса и фотография деревянного дома." loading="lazy" decoding="async">
-      <div class="case-notes">
-        <div><p class="case-type">Доработка · Строительство</p><h3 id="uuprof-title">Строй<em>Капитал</em></h3></div>
-        <div class="case-summary"><p>Доработка действующего сайта на Tilda: страницы ипотечных программ и блог в стиле существующего дизайна.</p><div class="portfolio-actions"><a class="case-read" href="works/uuprof.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Сайт компании">Обсудить похожий сайт</button></div></div>
-      </div>
-    </article>
-    <article class="portfolio-case" id="design-conference" aria-labelledby="design-conference-title">
-      <img class="case-pair" width="1536" height="1024" src="assets/paired-conference.jpg" alt="Сайт конференции на ноутбуке и телефоне. На чёрном фоне — наборный заголовок, зелёный VR-шлем и кнопка регистрации." loading="lazy" decoding="async">
-      <div class="case-notes">
-        <div><p class="case-type">Концепт · Конференция</p><h3 id="design-conference-title">Дизайн. Технологии. <em>Будущее.</em></h3></div>
-        <div class="case-summary"><p>Пиксельный шрифт и зелёный VR-шлем задают характер конференции. На обоих экранах цвет связывает главный образ с кнопкой регистрации.</p><div class="portfolio-actions"><a class="case-read" href="works/design-conference.html">Смотреть кейс</a><button type="button" class="case-enquiry" data-contact data-kind="Лендинг">Обсудить похожий сайт</button></div></div>
       </div>
     </article>
     </div>
@@ -353,12 +314,14 @@
       <nav aria-label="Разделы сайта" class="menu-routes">
         <button type="button" data-start data-preview="start">Главная</button>
         <button type="button" data-work data-preview="work">Работы</button>
+        <button type="button" data-reviews data-preview="reviews">Отзывы</button>
         <button type="button" data-approach data-preview="approach">Мой подход</button>
         <button type="button" data-services data-preview="services">Форматы сайтов</button>
         <button type="button" data-contact data-preview="contact">Обсудить проект</button>
+        <div class="menu-more"><a href="works.html">Все работы</a><a href="prices.html">Цены и сроки</a></div>
       </nav>
       <div class="menu-print" aria-hidden="true">
-        <div class="moon-window"><div class="plate plate-start"></div><div class="plate plate-work"></div><div class="plate plate-approach"><i></i><i></i><i></i></div><div class="plate plate-services"><img class="menu-logo" src="assets/dh-full.png" alt=""></div><div class="plate plate-contact"></div></div>
+        <div class="moon-window"><div class="plate plate-start"></div><div class="plate plate-work"></div><div class="plate plate-approach"><i></i><i></i><i></i></div><div class="plate plate-services"><img class="menu-logo" src="assets/dh-full.png" alt=""></div><div class="plate plate-contact"></div><div class="plate plate-reviews"></div></div>
         <span class="print-seal">光</span>
       </div>
     </div>

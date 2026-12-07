@@ -77,7 +77,7 @@
 @media (max-width:740px){.outcome-facts>div{grid-template-columns:1fr;gap:4px;padding:14px 0}}
 
 /* ── Цены и сроки ── */
-.prices-page .price-intro{min-height:0;padding-block:clamp(120px,13vw,190px) clamp(40px,5vw,72px)}
+.inner-page .price-intro{min-height:0;padding-block:clamp(120px,13vw,190px) clamp(40px,5vw,72px)}
 .price-lede{max-width:54ch;margin:0 0 32px;font:400 clamp(17px,1.35vw,21px)/1.55 var(--font-ui);color:var(--paper-muted)}
 .price-sheet{background:var(--paper);color:var(--ink);padding-block:clamp(16px,2vw,32px) var(--section-space)}
 .price-kicker{margin:0 0 16px;font:600 13px/1.4 var(--font-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--vermilion-deep)}
@@ -112,3 +112,63 @@
 
 /* ── Кнопки: один радиус во всех блоках (в нижней половине сайта и на странице цен он уже 12px) ── */
 body .primary,.portfolio-actions .case-read,.case-end a.return,.bound-cover button[data-open-leaf],.book-leaf .turn-leaf,main>footer .contact{border-radius:12px}
+
+/* ── Главная: ссылка на все работы рядом с листанием альбома ── */
+.album-tools{display:flex;align-items:center;gap:clamp(14px,2vw,28px)}
+.all-works{display:inline-flex;align-items:center;gap:9px;min-height:44px;color:#f2e6d0;font:500 15px/1.3 Arial,sans-serif;white-space:nowrap;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.all-works span{display:inline-grid;place-items:center;min-width:24px;height:24px;border:1px solid #b79c7e;border-radius:50%;color:#e9cfb7;font-size:12px;font-variant-numeric:tabular-nums}
+.all-works:hover{color:#f2b182}
+
+/* ── Все работы ── */
+.works-list{background:var(--ink);color:var(--paper-2);padding-block:clamp(56px,7vw,112px) var(--section-space)}
+.works-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,6vw,96px) clamp(24px,4vw,64px)}
+.works-grid>li:nth-child(even){margin-top:clamp(40px,6vw,96px)}
+.work-card{scroll-margin-top:96px}
+.work-card a{display:block;color:inherit;text-decoration:none}
+.work-frame{display:block;overflow:hidden;background:#221c19;border:1px solid var(--line)}
+.work-frame img{display:block;width:100%;height:auto;transition:scale .5s cubic-bezier(.2,.7,.2,1)}
+.work-type{display:flex;align-items:baseline;gap:14px;margin:20px 0 10px;font:500 14px/1.4 var(--font-ui);color:#e68d70}
+.work-type span{color:var(--muted);letter-spacing:.05em;font-variant-numeric:tabular-nums}
+.work-card h2{margin:0;font:400 clamp(30px,3.2vw,50px)/1.02 var(--font-display);letter-spacing:-.03em}
+.work-card h2 em{font-style:italic;color:#e68d70}
+.work-summary{max-width:48ch;margin:14px 0 0;font:400 16px/1.55 var(--font-ui);color:var(--muted)}
+.work-more{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font:500 15px/1.3 var(--font-ui);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.work-more::after{content:"→";display:inline-block;margin-left:8px;transition:translate .2s}
+.work-card:target .work-frame{outline:2px solid #e68d70;outline-offset:6px}
+@media (hover:hover){
+  .work-card a:hover .work-frame img{scale:1.03}
+  .work-card a:hover .work-more::after{translate:4px 0}
+  .work-card a:hover h2{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){.work-frame img,.work-more::after{transition:none}}
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .work-card{animation:work-arrive linear backwards;animation-timeline:view();animation-range:entry 0% entry 70%}
+  }
+}
+@keyframes work-arrive{from{opacity:.3;translate:0 36px}}
+@media (max-width:760px){
+  .works-grid{grid-template-columns:1fr}
+  .works-grid>li:nth-child(even){margin-top:0}
+}
+
+/* ── Меню: отзывы, все работы и цены ── */
+.menu-more{display:flex;flex-wrap:wrap;gap:2px 24px;margin-top:clamp(8px,1.8vh,20px)}
+.menu-more a{display:inline-flex;align-items:center;min-height:44px;color:#d9c9b3;font:500 clamp(15px,1.15vw,18px)/1.3 Arial,sans-serif;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.menu-more a:hover{color:#f48a70}
+.plate-reviews{background-image:url('assets/evening-engraving-800.webp');background-position:30% center}
+#site-menu[data-preview=reviews] .plate-reviews{opacity:1;transform:scale(1)}
+.menu-routes button[data-contact]{border-radius:12px}
+@media (prefers-reduced-motion:no-preference){
+  #site-menu[open] .menu-routes button:nth-child(6){animation-delay:.175s}
+  #site-menu[open] .menu-more{animation:enter-content .52s .21s ease-out backwards}
+}
+
+/* ── Первый экран на телефоне: рука персонажа не закрывает ссылку «Открыть работу» ── */
+@media (max-width:740px){
+  .sheet .work-link{translate:max(26px,7vw) 0;padding-block:12px 9px}
+}
+/* В меню стало пять крупных пунктов: на широком экране кегль чуть меньше, чтобы всё помещалось без прокрутки. */
+@media (min-width:741px) and (min-height:481px){
+  .menu-routes button:not([data-contact]){font-size:clamp(38px,min(5.2vw,8vh),104px)}
+}

@@ -112,8 +112,8 @@ for(const route of menuRoutes){
   route.addEventListener('focus',()=>previewRoute(route));
 }
 burger.onclick=()=>{
-  const activeSection=[$('#contact'),$('#services'),$('#approach'),$('#works')].find(section=>section.getBoundingClientRect().top<innerHeight*.5);
-  const place=activeSection?.id==='works'?'work':activeSection?.id || (finished?'work':'start');
+  const activeSection=[$('#contact'),$('#services'),$('#approach'),$('#client-note'),$('#works')].find(section=>section.getBoundingClientRect().top<innerHeight*.5);
+  const place=activeSection?.id==='works'?'work':activeSection?.id==='client-note'?'reviews':activeSection?.id || (finished?'work':'start');
   const current=menuRoutes.find(item=>item.dataset.preview===place);
   for(const item of menuRoutes){
     if(item===current)item.setAttribute('aria-current','location');
@@ -137,6 +137,10 @@ for(const section of ['approach','services']){
     travelTo(scrollY+$('#'+section).getBoundingClientRect().top);
   };
 }
+for(const b of document.querySelectorAll('[data-reviews]'))b.onclick=()=>{
+  closeMenu();$('#client-note-title').focus({preventScroll:true});
+  travelTo(scrollY+$('#client-note').getBoundingClientRect().top);
+};
 for(const b of document.querySelectorAll('[data-contact]'))b.onclick=()=>{
   closeMenu();panelExit?.cancel();setReview(false);
   if(dialog)dialog.showModal();
@@ -712,9 +716,21 @@ setupPortfolioAlbum();
 const entryUrl = new URL(location.href);
 const briefCase = entryUrl.searchParams.get('brief');
 if (briefCase && /^[\w-]+$/.test(briefCase)) {
-  const caseButton = document.querySelector(`[aria-labelledby="${briefCase}-title"] .case-enquiry`);
+  let caseButton = document.querySelector(`[aria-labelledby="${briefCase}-title"] .case-enquiry`);
+  // Работы нет в альбоме главной: её название и формат берём из списка у ссылки «Все работы».
+  let listed = null;
+  if (!caseButton) {
+    try { listed = JSON.parse(document.querySelector('[data-brief-works]').dataset.briefWorks)[briefCase]; } catch {}
+    if (listed) caseButton = document.querySelector('.case-enquiry');
+  }
   if (caseButton) {
     caseButton.click();
+    if (listed) {
+      setReference(listed[0]);
+      projectForm.elements.kind.value = listed[1];
+      if(bookClosing)projectForm.elements.kind.dispatchEvent(new Event('change'));
+      projectForm.dispatchEvent(new Event('input'));
+    }
     entryUrl.searchParams.delete('brief');
     if(bookClosing)entryUrl.hash='contact';
     try { history.replaceState(history.state, '', entryUrl.href); } catch {}
